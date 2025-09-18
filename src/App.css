@@ -36,3 +36,17 @@
     transform: rotate(360deg);
   }
 }
+
+.card {
+  margin-bottom: 24px;
+}
+
+@media (max-width: 767px) {
+  .col-md-4 {
+    margin-bottom: 24px;
+  }
+}
+
+.container {
+  max-width: 1200px;
+}
